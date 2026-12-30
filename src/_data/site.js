@@ -9,4 +9,5 @@ export default {
   linkedinUrl: "https://www.linkedin.com/in/karlgoldstraw/",
   companyName: "Karl Goldstraw Ltd",
   companyNumber: "17447203",
+  companyOffice: "66 Paul Street, London, EC2A\u00a04NA",
 };
