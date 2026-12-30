@@ -15,4 +15,4 @@ I've built accessibility strategies, governance and training in organisations wi
 
 ## Get in touch
 
-Email me at [{{ site.email }}](mailto:{{ site.email }}) or find me on [LinkedIn]({{ site.linkedinUrl }}).
+Email [{{ site.email }}](mailto:{{ site.email }}) or find me on [LinkedIn]({{ site.linkedinUrl }}).
