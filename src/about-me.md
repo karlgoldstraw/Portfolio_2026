@@ -13,6 +13,8 @@ I work at component level with designers and engineers, define the accessibility
 
 I've built accessibility strategies, governance and training in organisations with low maturity, and I've done the hands-on work in enterprise design systems in my time at JPMorganChase, Hargreaves Lansdown, Elekta and others.
 
+I work through my company, {{ site.companyName }}, providing accessibility consultancy and building accessible apps.
+
 ## Get in touch
 
 Email [{{ site.email }}](mailto:{{ site.email }}) or find me on [LinkedIn]({{ site.linkedinUrl }}).
