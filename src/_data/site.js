@@ -5,7 +5,7 @@ export default {
     "Accessibility specialist with over 15 years in user-centred design, delivering accessible design systems.",
   url: "https://karlgoldstraw.com",
   author: "Karl Goldstraw",
-  email: "karlgoldstraw@gmail.com",
+  email: "me@karlgoldstraw.com",
   linkedinUrl: "https://www.linkedin.com/in/karlgoldstraw/",
   companyName: "Karl Goldstraw Ltd",
   companyNumber: "17447203",

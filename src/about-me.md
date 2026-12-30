@@ -12,3 +12,7 @@ eleventyNavigation:
 I work at component level with designers and engineers, define the accessibility requirements a system needs before anything ships, and write the guidance that keeps it that way. I'm a designer who knows front end technologies, so I can hold both the design conversation and the code implementation one.
 
 I've built accessibility strategies, governance and training in organisations with low maturity, and I've done the hands-on work in enterprise design systems in my time at JPMorganChase, Hargreaves Lansdown, Elekta and others.
+
+## Get in touch
+
+Email me at [{{ site.email }}](mailto:{{ site.email }}) or find me on [LinkedIn]({{ site.linkedinUrl }}).
